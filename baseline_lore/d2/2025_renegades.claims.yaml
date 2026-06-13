@@ -1,0 +1,48 @@
+id: "2025_renegades"
+title: "Renegades"
+type: "release_baseline"
+game: "Destiny 2"
+coverage_level: "surface"
+status: "source_checked"
+claims:
+  - id: "renegades_001"
+    text: "Renegades launched on December 2, 2025 as the second expansion in the Year of Prophecy."
+    status: "canon_fact"
+    confidence: "high"
+    evidence:
+      - source_url: "https://www.bungie.net/7/en/News/Article/renegades_launch_blog"
+        source_title: "Destiny 2: Renegades Launch Blog"
+        source_site: "bungie_official"
+        source_type: "news"
+  - id: "renegades_002"
+    text: "The Renegades launch blog describes Lawless Frontier as a new replayable activity with Syndicate faction reputation."
+    status: "canon_fact"
+    confidence: "high"
+    evidence:
+      - source_url: "https://www.bungie.net/7/en/News/Article/renegades_launch_blog"
+        source_title: "Destiny 2: Renegades Launch Blog"
+        source_site: "bungie_official"
+        source_type: "news"
+  - id: "renegades_003"
+    text: "Renegades added the Equilibrium dungeon for players who purchased Renegades or the Year of Prophecy edition."
+    status: "canon_fact"
+    confidence: "high"
+    evidence:
+      - source_url: "https://www.bungie.net/7/en/News/Article/renegades_launch_blog"
+        source_title: "Destiny 2: Renegades Launch Blog"
+        source_site: "bungie_official"
+        source_type: "news"
+search_seeds:
+  ishtar:
+    - "Renegades Lawless Frontier"
+    - "Equilibrium dungeon Renegades"
+  destinypedia:
+    - "Renegades"
+    - "Lawless Frontier"
+  bungie:
+    - "Renegades launch blog Lawless Frontier Equilibrium"
+related_entities:
+  - "Syndicate"
+  - "Lawless Frontier"
+known_ambiguities:
+  - "Star Wars inspiration is product framing, not a claim that Star Wars is Destiny canon."

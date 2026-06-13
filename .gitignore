@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+dist/
+build/
+*.egg-info/
+
+# Runtime cache is reproducibility/debug output, not source.
+cache/pages/**/*.json
+cache/search_results/**/*.json
+cache/snippets/**/*.json
+cache/traces/**/*.json

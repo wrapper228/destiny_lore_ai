@@ -1,0 +1,56 @@
+id: "2026_monument_of_triumph"
+title: "Monument of Triumph"
+type: "final_live_service_update_baseline"
+game: "Destiny 2"
+coverage_level: "surface"
+status: "source_checked"
+claims:
+  - id: "monument_001"
+    text: "Bungie announced that June 9, 2026 would bring the final live-service content update for Destiny 2."
+    status: "canon_fact"
+    confidence: "high"
+    evidence:
+      - source_url: "https://www.bungie.net/7/en/News/article/d2_may_21_2026"
+        source_title: "Destiny 2: Every End is a New Beginning"
+        source_site: "bungie_official"
+        source_type: "news"
+  - id: "monument_002"
+    text: "Bungie named the June 9, 2026 update Destiny 2: Monument of Triumph and made it available to all players."
+    status: "canon_fact"
+    confidence: "high"
+    evidence:
+      - source_url: "https://www.bungie.net/7/en/News/article/d2_may_21_2026"
+        source_title: "Destiny 2: Every End is a New Beginning"
+        source_site: "bungie_official"
+        source_type: "news"
+  - id: "monument_003"
+    text: "Monument of Triumph broadened the older Moments of Triumph-style celebration across Destiny 2 rather than only the most recent chapter."
+    status: "canon_fact"
+    confidence: "high"
+    evidence:
+      - source_url: "https://www.bungie.net/7/en/News/article/d2_may_21_2026"
+        source_title: "Destiny 2: Every End is a New Beginning"
+        source_site: "bungie_official"
+        source_type: "news"
+  - id: "monument_004"
+    text: "The June 4, 2026 TWID described Monument of Triumph rewards including returning shaders, armor ornament sets, Exotic Faction Ornaments, and other items."
+    status: "canon_fact"
+    confidence: "high"
+    evidence:
+      - source_url: "https://www.bungie.net/7/en/News/article/twid_06_04_2026"
+        source_title: "This Week In Destiny - 06/04/2026"
+        source_site: "bungie_official"
+        source_type: "news"
+search_seeds:
+  ishtar:
+    - "Monument of Triumph"
+  destinypedia:
+    - "Monument of Triumph"
+  bungie:
+    - "Monument of Triumph June 9 2026"
+    - "This Week In Destiny 06/04/2026 Monument of Triumph"
+related_entities:
+  - "Guardian"
+  - "Destiny 2"
+known_ambiguities:
+  - "Monument of Triumph is the 2026 final live-service update; Moments of Triumph 2024 was a separate March 2025 event."

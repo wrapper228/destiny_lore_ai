@@ -1,0 +1,38 @@
+id: "2025_ash_and_iron"
+title: "Ash & Iron"
+type: "major_update_baseline"
+game: "Destiny 2"
+coverage_level: "surface"
+status: "source_checked"
+claims:
+  - id: "ashiron_001"
+    text: "Ash & Iron launched on September 9, 2025 as a Major Update for The Edge of Fate."
+    status: "canon_fact"
+    confidence: "high"
+    evidence:
+      - source_url: "https://www.bungie.net/7/en/News/Article/launch_blog_destiny_ash_iron"
+        source_title: "Destiny 2: Ash & Iron Launch Blog"
+        source_site: "bungie_official"
+        source_type: "news"
+  - id: "ashiron_002"
+    text: "Ash & Iron added the Reclaim three-player activity in the Plaguelands and updates to Portal systems."
+    status: "canon_fact"
+    confidence: "high"
+    evidence:
+      - source_url: "https://www.bungie.net/7/en/News/Article/launch_blog_destiny_ash_iron"
+        source_title: "Destiny 2: Ash & Iron Launch Blog"
+        source_site: "bungie_official"
+        source_type: "news"
+search_seeds:
+  ishtar:
+    - "Ash and Iron Reclaim Plaguelands"
+  destinypedia:
+    - "Ash and Iron"
+    - "Plaguelands"
+  bungie:
+    - "Ash & Iron Launch Blog Reclaim"
+related_entities:
+  - "The Conductor"
+  - "Plaguelands"
+known_ambiguities:
+  - "Use live retrieval before making detailed claims about The Conductor's plans."

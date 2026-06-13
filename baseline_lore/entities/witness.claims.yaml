@@ -1,0 +1,38 @@
+id: "witness"
+title: "The Witness"
+type: "entity_baseline"
+game: "Destiny 2"
+coverage_level: "surface"
+status: "source_checked"
+claims:
+  - id: "wit_001"
+    text: "The Witness is a major antagonist of the Light and Darkness Saga."
+    status: "source_summary"
+    confidence: "high"
+    evidence:
+      - source_url: "https://www.destinypedia.com/The_Witness"
+        source_title: "The Witness"
+        source_site: "destinypedia"
+        source_type: "wiki_page"
+  - id: "wit_002"
+    text: "The Witness should not be treated as identical to Darkness without direct supporting evidence."
+    status: "source_summary"
+    confidence: "high"
+    evidence:
+      - source_url: "https://www.destinypedia.com/Darkness"
+        source_title: "Darkness"
+        source_site: "destinypedia"
+        source_type: "wiki_page"
+search_seeds:
+  ishtar:
+    - "The Witness Darkness"
+    - "Witness Final Shape"
+  destinypedia:
+    - "The Witness"
+    - "Darkness"
+related_entities:
+  - "Traveler"
+  - "Darkness"
+  - "Disciples"
+known_ambiguities:
+  - "Separate entity claims about the Witness from metaphysical claims about Darkness."

@@ -1,0 +1,41 @@
+id: "2022_the_witch_queen"
+title: "The Witch Queen"
+type: "release_baseline"
+game: "Destiny 2"
+coverage_level: "surface"
+status: "source_checked"
+claims:
+  - id: "wq_001"
+    text: "The Witch Queen centers on Savathun and the Lucent Brood."
+    status: "source_summary"
+    confidence: "high"
+    evidence:
+      - source_url: "https://www.destinypedia.com/The_Witch_Queen"
+        source_title: "The Witch Queen"
+        source_site: "destinypedia"
+        source_type: "wiki_page"
+  - id: "wq_002"
+    text: "The Lucent Brood are Hive associated with wielding the Light."
+    status: "source_summary"
+    confidence: "high"
+    evidence:
+      - source_url: "https://www.destinypedia.com/Lucent_Brood"
+        source_title: "Lucent Brood"
+        source_site: "destinypedia"
+        source_type: "wiki_page"
+    forbidden_overstatements:
+      - "Savathun simply stole the Light."
+search_seeds:
+  ishtar:
+    - "Savathun Ghost resurrection"
+    - "Lucent Brood Light"
+    - "Witch Queen campaign"
+  destinypedia:
+    - "The Witch Queen"
+    - "Lucent Brood"
+related_entities:
+  - "Savathun"
+  - "Traveler"
+  - "Ghosts"
+known_ambiguities:
+  - "Do not state that Savathun stole the Light unless current retrieved evidence directly supports that wording."

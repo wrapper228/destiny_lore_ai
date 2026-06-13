@@ -1,0 +1,37 @@
+id: "light"
+title: "Light"
+type: "concept_baseline"
+game: "Destiny"
+coverage_level: "surface"
+status: "source_checked"
+claims:
+  - id: "light_001"
+    text: "Light is a central paracausal force in Destiny."
+    status: "source_summary"
+    confidence: "high"
+    evidence:
+      - source_url: "https://www.destinypedia.com/Light"
+        source_title: "Light"
+        source_site: "destinypedia"
+        source_type: "wiki_page"
+  - id: "light_002"
+    text: "Guardians are commonly associated with wielding the Light through Ghosts and the Traveler."
+    status: "source_summary"
+    confidence: "high"
+    evidence:
+      - source_url: "https://www.destinypedia.com/Guardian"
+        source_title: "Guardian"
+        source_site: "destinypedia"
+        source_type: "wiki_page"
+search_seeds:
+  ishtar:
+    - "Light Traveler Ghost Guardian"
+  destinypedia:
+    - "Light"
+    - "Guardian"
+related_entities:
+  - "Traveler"
+  - "Ghosts"
+  - "Guardian"
+known_ambiguities:
+  - "Avoid broad metaphysical claims without primary-source retrieval."

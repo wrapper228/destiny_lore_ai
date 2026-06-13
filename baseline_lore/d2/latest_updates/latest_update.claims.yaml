@@ -1,0 +1,37 @@
+id: "latest_update"
+title: "Latest Destiny 2 Update Context"
+type: "latest_update_baseline"
+game: "Destiny 2"
+coverage_level: "surface"
+status: "source_checked"
+claims:
+  - id: "latest_001"
+    text: "As of 2026-06-13, the latest major Destiny 2 update represented in this repository is Monument of Triumph from June 9, 2026."
+    status: "canon_fact"
+    confidence: "high"
+    evidence:
+      - source_url: "https://www.bungie.net/7/en/News/article/d2_may_21_2026"
+        source_title: "Destiny 2: Every End is a New Beginning"
+        source_site: "bungie_official"
+        source_type: "news"
+  - id: "latest_002"
+    text: "Shadow and Order should be treated as a delayed/renamed roadmap label, not the shipped June 2026 update name."
+    status: "canon_fact"
+    confidence: "high"
+    evidence:
+      - source_url: "https://www.bungie.net/7/en/news/article/twid_02_19_2026"
+        source_title: "This Week In Destiny - 02/19/2026"
+        source_site: "bungie_official"
+        source_type: "news"
+search_seeds:
+  ishtar:
+    - "Monument of Triumph"
+  destinypedia:
+    - "Monument of Triumph"
+  bungie:
+    - "Destiny 2 Monument of Triumph June 9 2026"
+related_entities:
+  - "Guardian"
+  - "Destiny 2"
+known_ambiguities:
+  - "The phrase Moments of Triumph may refer to older recurring events; use Monument of Triumph for the June 2026 update."

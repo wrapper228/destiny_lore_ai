@@ -1,0 +1,38 @@
+id: "2018_forsaken"
+title: "Forsaken"
+type: "release_baseline"
+game: "Destiny 2"
+coverage_level: "surface"
+status: "source_checked"
+claims:
+  - id: "forsaken_001"
+    text: "Forsaken is a Destiny 2 expansion associated with the Tangled Shore and Dreaming City era."
+    status: "source_summary"
+    confidence: "high"
+    evidence:
+      - source_url: "https://www.destinypedia.com/Forsaken"
+        source_title: "Forsaken"
+        source_site: "destinypedia"
+        source_type: "wiki_page"
+  - id: "forsaken_002"
+    text: "Forsaken's story prominently involves the death of Cayde-6 and the hunt for Uldren Sov."
+    status: "source_summary"
+    confidence: "high"
+    evidence:
+      - source_url: "https://www.destinypedia.com/Forsaken"
+        source_title: "Forsaken"
+        source_site: "destinypedia"
+        source_type: "wiki_page"
+search_seeds:
+  ishtar:
+    - "Cayde Uldren Forsaken"
+    - "Dreaming City curse"
+  destinypedia:
+    - "Forsaken"
+    - "Uldren Sov"
+related_entities:
+  - "Cayde-6"
+  - "Uldren Sov"
+  - "Awoken"
+known_ambiguities:
+  - "Use primary evidence for details about Riven, Savathun, and the Dreaming City curse."

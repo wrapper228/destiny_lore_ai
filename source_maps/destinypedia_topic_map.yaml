@@ -1,0 +1,14 @@
+topics:
+  release:
+    path_markers:
+      - "Expansion"
+      - "Episode"
+  entity:
+    path_markers:
+      - "Category:Characters"
+      - "Category:Species"
+  concept:
+    path_markers:
+      - "Light"
+      - "Darkness"
+default_source_type: "wiki_page"

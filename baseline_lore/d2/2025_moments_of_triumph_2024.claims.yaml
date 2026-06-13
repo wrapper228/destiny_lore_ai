@@ -1,0 +1,37 @@
+id: "2025_moments_of_triumph_2024"
+title: "Moments of Triumph 2024"
+type: "event_baseline"
+game: "Destiny 2"
+coverage_level: "surface"
+status: "source_checked"
+claims:
+  - id: "mot2024_001"
+    text: "Moments of Triumph 2024 returned on March 4, 2025 with 33 challenges from the prior year."
+    status: "canon_fact"
+    confidence: "high"
+    evidence:
+      - source_url: "https://www.bungie.net/7/en/News/Article/twid_02_27_2025"
+        source_title: "This Week in Destiny - 02/27/2025"
+        source_site: "bungie_official"
+        source_type: "news"
+  - id: "mot2024_002"
+    text: "The 2024 Moments of Triumph reward track included the MMXXIV title for completing 26 of 30 listed challenges."
+    status: "canon_fact"
+    confidence: "high"
+    evidence:
+      - source_url: "https://www.bungie.net/7/en/News/Article/twid_02_27_2025"
+        source_title: "This Week in Destiny - 02/27/2025"
+        source_site: "bungie_official"
+        source_type: "news"
+search_seeds:
+  ishtar:
+    - "Moments of Triumph 2024"
+  destinypedia:
+    - "Moments of Triumph 2024"
+  bungie:
+    - "Moments of Triumph returns March 4 2025"
+related_entities:
+  - "Guardian"
+  - "The Witness"
+known_ambiguities:
+  - "Do not confuse this March 2025 event with the June 2026 Monument of Triumph update."

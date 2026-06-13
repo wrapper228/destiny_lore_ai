@@ -1,0 +1,13 @@
+patterns:
+  transcript:
+    - "/transcripts/"
+    - "/interactions/"
+  lore_entry:
+    - "/entries/"
+  grimoire:
+    - "/cards/"
+  record:
+    - "/records/"
+  item_lore:
+    - "/items/"
+default: "unknown"

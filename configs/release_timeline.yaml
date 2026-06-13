@@ -1,0 +1,71 @@
+current_as_of: "2026-06-13"
+entries:
+  - id: the_final_shape
+    date: "2024-06-04"
+    title: "Destiny 2: The Final Shape"
+    type: expansion
+    sources:
+      - "https://www.destinypedia.com/The_Final_Shape"
+  - id: episode_echoes
+    date: "2024-06-11"
+    title: "Episode: Echoes"
+    type: episode
+    sources:
+      - "https://www.destinypedia.com/Episode:_Echoes"
+  - id: episode_revenant
+    date: "2024-10-08"
+    title: "Episode: Revenant"
+    type: episode
+    sources:
+      - "https://www.destinypedia.com/Episode:_Revenant"
+  - id: episode_heresy
+    date: "2025-02-04"
+    title: "Episode: Heresy"
+    type: episode
+    sources:
+      - "https://www.bungie.net/7/en/News/Article/destiny_update_8_2_0"
+  - id: moments_of_triumph_2024
+    date: "2025-03-04"
+    title: "Moments of Triumph 2024"
+    type: event
+    sources:
+      - "https://www.bungie.net/7/en/News/Article/twid_02_27_2025"
+  - id: rite_of_the_nine
+    date: "2025-05-06"
+    title: "Rite of the Nine"
+    type: event
+    sources:
+      - "https://www.bungie.net/7/en/News/Article/year_of_prophecy_reveal_recap"
+  - id: the_edge_of_fate
+    date: "2025-07-15"
+    title: "Destiny 2: The Edge of Fate"
+    type: expansion
+    sources:
+      - "https://www.bungie.net/7/en/News/Article/year_of_prophecy_reveal_recap"
+      - "https://www.bungie.net/7/en/News/Article/twid_07_17_2025"
+  - id: ash_and_iron
+    date: "2025-09-09"
+    title: "Ash & Iron"
+    type: major_update
+    sources:
+      - "https://www.bungie.net/7/en/News/Article/launch_blog_destiny_ash_iron"
+  - id: renegades
+    date: "2025-12-02"
+    title: "Destiny 2: Renegades"
+    type: expansion
+    sources:
+      - "https://www.bungie.net/7/en/News/Article/year_of_prophecy_reveal_recap"
+      - "https://www.bungie.net/7/en/News/Article/renegades_launch_blog"
+  - id: shadow_and_order_delayed
+    date: "2026-02-19"
+    title: "Shadow and Order delayed and renamed"
+    type: roadmap_change
+    sources:
+      - "https://www.bungie.net/7/en/news/article/twid_02_19_2026"
+  - id: monument_of_triumph
+    date: "2026-06-09"
+    title: "Destiny 2: Monument of Triumph"
+    type: final_live_service_update
+    sources:
+      - "https://www.bungie.net/7/en/News/article/d2_may_21_2026"
+      - "https://www.bungie.net/7/en/News/article/twid_06_04_2026"

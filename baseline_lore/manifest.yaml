@@ -1,0 +1,31 @@
+current_as_of: "2026-06-13"
+verification_policy:
+  allowed_statuses:
+    - draft
+    - source_checked
+    - validator_passed
+    - human_verified
+  codex_may_set:
+    - draft
+    - source_checked
+  human_only:
+    - human_verified
+units:
+  - baseline_lore/timelines/global_chronology.claims.yaml
+  - baseline_lore/d1/2015_the_taken_king.claims.yaml
+  - baseline_lore/d2/2018_forsaken.claims.yaml
+  - baseline_lore/d2/2022_the_witch_queen.claims.yaml
+  - baseline_lore/d2/2024_the_final_shape.claims.yaml
+  - baseline_lore/d2/2025_episode_heresy.claims.yaml
+  - baseline_lore/d2/2025_moments_of_triumph_2024.claims.yaml
+  - baseline_lore/d2/2025_the_edge_of_fate.claims.yaml
+  - baseline_lore/d2/2025_ash_and_iron.claims.yaml
+  - baseline_lore/d2/2025_renegades.claims.yaml
+  - baseline_lore/d2/2026_shadow_and_order_delayed.claims.yaml
+  - baseline_lore/d2/2026_monument_of_triumph.claims.yaml
+  - baseline_lore/d2/latest_updates/latest_update.claims.yaml
+  - baseline_lore/entities/savathun.claims.yaml
+  - baseline_lore/entities/oryx.claims.yaml
+  - baseline_lore/entities/witness.claims.yaml
+  - baseline_lore/concepts/light.claims.yaml
+  - baseline_lore/concepts/darkness.claims.yaml

@@ -1,0 +1,37 @@
+id: "oryx"
+title: "Oryx"
+type: "entity_baseline"
+game: "Destiny"
+coverage_level: "surface"
+status: "source_checked"
+claims:
+  - id: "oryx_001"
+    text: "Oryx is known as the Taken King."
+    status: "source_summary"
+    confidence: "high"
+    evidence:
+      - source_url: "https://www.destinypedia.com/Oryx,_the_Taken_King"
+        source_title: "Oryx, the Taken King"
+        source_site: "destinypedia"
+        source_type: "wiki_page"
+  - id: "oryx_002"
+    text: "The Books of Sorrow are an important source family for Oryx's origin and Hive cosmology."
+    status: "source_summary"
+    confidence: "high"
+    evidence:
+      - source_url: "https://www.ishtar-collective.net/categories/books-of-sorrow"
+        source_title: "Books of Sorrow"
+        source_site: "ishtar"
+        source_type: "grimoire"
+search_seeds:
+  ishtar:
+    - "Books of Sorrow Oryx"
+    - "Auryx Oryx"
+  destinypedia:
+    - "Oryx the Taken King"
+related_entities:
+  - "Hive"
+  - "Savathun"
+  - "Xivu Arath"
+known_ambiguities:
+  - "Books of Sorrow are in-universe texts; be careful with narrator reliability."

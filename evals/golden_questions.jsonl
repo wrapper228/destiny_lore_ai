@@ -1,0 +1,7 @@
+{"question":"Who is Oryx?","expected_source_hint":["Books of Sorrow"],"answer_type":"entity_summary"}
+{"question":"Did Savathun steal the Light?","answer_type":"canon_vs_interpretation"}
+{"question":"What is the Dark City?","answer_type":"location_summary"}
+{"question":"Are the Witness and the Darkness the same thing?","answer_type":"distinction"}
+{"question":"What changed in The Final Shape?","answer_type":"release_summary"}
+{"question":"What changed in The Edge of Fate?","expected_source_hint":["Kepler","Year of Prophecy"],"answer_type":"release_summary"}
+{"question":"What is Monument of Triumph?","expected_source_hint":["June 9 2026"],"answer_type":"release_update"}

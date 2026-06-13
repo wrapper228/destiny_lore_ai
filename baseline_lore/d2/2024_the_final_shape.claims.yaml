@@ -1,0 +1,38 @@
+id: "2024_the_final_shape"
+title: "The Final Shape"
+type: "release_baseline"
+game: "Destiny 2"
+coverage_level: "surface"
+status: "source_checked"
+claims:
+  - id: "tfs_001"
+    text: "The Final Shape is the Destiny 2 expansion that concludes the Light and Darkness Saga."
+    status: "source_summary"
+    confidence: "high"
+    evidence:
+      - source_url: "https://www.destinypedia.com/The_Final_Shape"
+        source_title: "The Final Shape"
+        source_site: "destinypedia"
+        source_type: "wiki_page"
+  - id: "tfs_002"
+    text: "The Pale Heart is the destination associated with The Final Shape."
+    status: "source_summary"
+    confidence: "high"
+    evidence:
+      - source_url: "https://www.destinypedia.com/Pale_Heart"
+        source_title: "Pale Heart"
+        source_site: "destinypedia"
+        source_type: "wiki_page"
+search_seeds:
+  ishtar:
+    - "The Final Shape Witness Pale Heart"
+    - "Excision Witness"
+  destinypedia:
+    - "The Final Shape"
+    - "Pale Heart"
+related_entities:
+  - "Witness"
+  - "Traveler"
+  - "Vanguard"
+known_ambiguities:
+  - "Use current retrieval for exact post-raid and Excision wording."

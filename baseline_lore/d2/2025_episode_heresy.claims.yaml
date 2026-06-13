@@ -1,0 +1,40 @@
+id: "2025_episode_heresy"
+title: "Episode: Heresy"
+type: "release_baseline"
+game: "Destiny 2"
+coverage_level: "surface"
+status: "source_checked"
+claims:
+  - id: "heresy_001"
+    text: "Episode Heresy began on February 4, 2025 as the final Episode for the year of The Final Shape."
+    status: "canon_fact"
+    confidence: "high"
+    evidence:
+      - source_url: "https://www.bungie.net/7/en/News/Article/destiny_update_8_2_0"
+        source_title: "Destiny 2 Update 8.2.0"
+        source_site: "bungie_official"
+        source_type: "news"
+  - id: "heresy_002"
+    text: "Heresy brought new story content, new activities, new rewards, and a return to the Dreadnaught context."
+    status: "canon_fact"
+    confidence: "high"
+    evidence:
+      - source_url: "https://www.bungie.net/7/en/News/Article/twid_02_06_2025"
+        source_title: "This Week In Destiny - 02/06/2025"
+        source_site: "bungie_official"
+        source_type: "news"
+search_seeds:
+  ishtar:
+    - "Heresy Dreadnaught Taken"
+    - "Barrow-Dyad Derealize"
+  destinypedia:
+    - "Episode Heresy"
+    - "Dreadnaught"
+  bungie:
+    - "Destiny 2 Update 8.2.0 Heresy"
+related_entities:
+  - "Oryx"
+  - "Hive"
+  - "Taken"
+known_ambiguities:
+  - "Use runtime retrieval for story-ending details and exact Echo/Oryx claims."

@@ -1,0 +1,49 @@
+id: "2025_the_edge_of_fate"
+title: "The Edge of Fate"
+type: "release_baseline"
+game: "Destiny 2"
+coverage_level: "surface"
+status: "source_checked"
+claims:
+  - id: "edge_001"
+    text: "The Edge of Fate launched on July 15, 2025."
+    status: "canon_fact"
+    confidence: "high"
+    evidence:
+      - source_url: "https://www.bungie.net/7/en/News/Article/year_of_prophecy_reveal_recap"
+        source_title: "The Edge of Fate and Year of Prophecy Reveal Recap"
+        source_site: "bungie_official"
+        source_type: "news"
+  - id: "edge_002"
+    text: "The Edge of Fate introduced Kepler as a new destination and set the stage for the Fate Saga."
+    status: "canon_fact"
+    confidence: "high"
+    evidence:
+      - source_url: "https://www.bungie.net/7/en/News/Article/year_of_prophecy_reveal_recap"
+        source_title: "The Edge of Fate and Year of Prophecy Reveal Recap"
+        source_site: "bungie_official"
+        source_type: "news"
+  - id: "edge_003"
+    text: "Bungie described The Edge of Fate as beginning the Year of Prophecy and a new long narrative arc focused on the Nine."
+    status: "canon_fact"
+    confidence: "high"
+    evidence:
+      - source_url: "https://www.bungie.net/7/en/News/Article/twid_07_17_2025"
+        source_title: "This Week In Destiny - 07/17/2025"
+        source_site: "bungie_official"
+        source_type: "news"
+search_seeds:
+  ishtar:
+    - "The Edge of Fate Kepler Nine"
+    - "Fate Saga Nine"
+  destinypedia:
+    - "The Edge of Fate"
+    - "Kepler"
+  bungie:
+    - "The Edge of Fate July 15 2025"
+related_entities:
+  - "The Nine"
+  - "Kepler"
+  - "Emissary"
+known_ambiguities:
+  - "The Edge of Fate intentionally leaves questions unanswered; avoid overexplaining unresolved Fate Saga details."

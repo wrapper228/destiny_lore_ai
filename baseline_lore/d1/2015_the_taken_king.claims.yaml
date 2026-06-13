@@ -1,0 +1,38 @@
+id: "2015_the_taken_king"
+title: "The Taken King"
+type: "release_baseline"
+game: "Destiny"
+coverage_level: "surface"
+status: "source_checked"
+claims:
+  - id: "ttk_001"
+    text: "The Taken King is centered on Oryx after the death of Crota."
+    status: "source_summary"
+    confidence: "high"
+    evidence:
+      - source_url: "https://www.destinypedia.com/The_Taken_King"
+        source_title: "The Taken King"
+        source_site: "destinypedia"
+        source_type: "wiki_page"
+  - id: "ttk_002"
+    text: "The Dreadnaught is Oryx's ship and throne world context for The Taken King."
+    status: "source_summary"
+    confidence: "high"
+    evidence:
+      - source_url: "https://www.destinypedia.com/Dreadnaught"
+        source_title: "Dreadnaught"
+        source_site: "destinypedia"
+        source_type: "wiki_page"
+search_seeds:
+  ishtar:
+    - "Books of Sorrow Oryx"
+    - "Dreadnaught Oryx Taken King"
+  destinypedia:
+    - "The Taken King"
+    - "Dreadnaught"
+related_entities:
+  - "Oryx"
+  - "Crota"
+  - "Hive"
+known_ambiguities:
+  - "Use Ishtar for Books of Sorrow details before making cosmology claims."

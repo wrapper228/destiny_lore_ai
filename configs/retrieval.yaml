@@ -1,0 +1,18 @@
+normal:
+  max_search_queries: 4
+  max_pages_opened: 12
+  max_depth: 1
+  max_links_per_page: 5
+  counter_evidence_required: true
+
+deep:
+  max_search_queries: 12
+  max_pages_opened: 40
+  max_depth: 2
+  max_links_per_page: 8
+  counter_evidence_required: true
+
+cache:
+  enabled: true
+  cache_full_opened_pages_for_debug: true
+  cache_full_site_mirror_allowed: false

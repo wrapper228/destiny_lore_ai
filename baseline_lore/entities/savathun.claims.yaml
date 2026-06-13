@@ -1,0 +1,40 @@
+id: "savathun"
+title: "Savathun"
+type: "entity_baseline"
+game: "Destiny 2"
+coverage_level: "surface"
+status: "source_checked"
+claims:
+  - id: "sav_001"
+    text: "Savathun is known as the Witch Queen."
+    status: "source_summary"
+    confidence: "high"
+    evidence:
+      - source_url: "https://www.destinypedia.com/Savath%C3%BBn,_the_Witch_Queen"
+        source_title: "Savathun, the Witch Queen"
+        source_site: "destinypedia"
+        source_type: "wiki_page"
+  - id: "sav_002"
+    text: "Questions about Savathun and the Light require careful distinction between canon facts and overstatement."
+    status: "source_summary"
+    confidence: "high"
+    evidence:
+      - source_url: "https://www.destinypedia.com/The_Witch_Queen"
+        source_title: "The Witch Queen"
+        source_site: "destinypedia"
+        source_type: "wiki_page"
+    forbidden_overstatements:
+      - "Savathun stole the Light."
+search_seeds:
+  ishtar:
+    - "Savathun Light Ghost"
+    - "Savathun resurrection"
+  destinypedia:
+    - "Savathun"
+    - "The Witch Queen"
+related_entities:
+  - "Traveler"
+  - "Ghosts"
+  - "Lucent Brood"
+known_ambiguities:
+  - "Do not assert the Traveler's intent without direct retrieved support."

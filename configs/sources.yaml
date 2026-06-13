@@ -1,0 +1,48 @@
+runtime_sources:
+  ishtar:
+    search_url_template: "https://www.ishtar-collective.net/search/{query}"
+    allowed_domains:
+      - "www.ishtar-collective.net"
+    purpose:
+      - "primary lore evidence"
+      - "transcripts"
+      - "lore entries"
+      - "grimoire cards"
+  destinypedia:
+    search_url_template: "https://www.destinypedia.com/index.php?search={query}"
+    allowed_domains:
+      - "www.destinypedia.com"
+    purpose:
+      - "overview"
+      - "alias discovery"
+      - "release context"
+      - "internal link discovery"
+
+baseline_release_sources:
+  bungie_official:
+    allowed_domains:
+      - "www.bungie.net"
+      - "help.bungie.net"
+      - "press.bungie.com"
+    purpose:
+      - "official release dates"
+      - "current update status"
+      - "Bungie-published roadmap context"
+    runtime_lore_retrieval_allowed: false
+
+bounded_fallbacks:
+  destinypedia_source_checked_baseline_urls:
+    enabled_when: "Destinypedia search endpoint returns an HTTP error such as 403"
+    scope: "URLs already present as evidence in source_checked, validator_passed, or human_verified baseline files"
+    purpose:
+      - "retain overview/alias discovery when the public search endpoint blocks automated clients"
+    forbidden:
+      - "LLM-suggested arbitrary URLs"
+      - "unbounded wiki crawling"
+      - "fallback to non-baseline Destinypedia pages"
+
+blocked:
+  - "arbitrary open_url"
+  - "full-site mirroring"
+  - "unbounded recursive crawling"
+  - "fan theory ingestion as canon"

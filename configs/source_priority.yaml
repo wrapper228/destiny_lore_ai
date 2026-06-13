@@ -1,0 +1,33 @@
+source_priority:
+  - source_site: ishtar
+    source_type: transcript
+    priority: 100
+  - source_site: ishtar
+    source_type: interaction
+    priority: 95
+  - source_site: ishtar
+    source_type: lore_entry
+    priority: 90
+  - source_site: ishtar
+    source_type: grimoire
+    priority: 85
+  - source_site: ishtar
+    source_type: record
+    priority: 75
+  - source_site: ishtar
+    source_type: item_lore
+    priority: 70
+  - source_site: bungie_official
+    source_type: news
+    priority: 65
+    allowed_for: "release/update baseline metadata only"
+  - source_site: destinypedia
+    source_type: cited_wiki_page
+    priority: 55
+  - source_site: destinypedia
+    source_type: wiki_page
+    priority: 40
+
+policy:
+  destinypedia_subtle_claims_need_primary_check: true
+  official_bungie_runtime_lore_retrieval_allowed: false

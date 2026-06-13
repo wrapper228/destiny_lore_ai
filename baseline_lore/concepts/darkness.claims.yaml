@@ -1,0 +1,38 @@
+id: "darkness"
+title: "Darkness"
+type: "concept_baseline"
+game: "Destiny"
+coverage_level: "surface"
+status: "source_checked"
+claims:
+  - id: "dark_001"
+    text: "Darkness is a central paracausal force in Destiny."
+    status: "source_summary"
+    confidence: "high"
+    evidence:
+      - source_url: "https://www.destinypedia.com/Darkness"
+        source_title: "Darkness"
+        source_site: "destinypedia"
+        source_type: "wiki_page"
+  - id: "dark_002"
+    text: "The Witness is associated with Darkness but should not automatically be equated with Darkness itself."
+    status: "source_summary"
+    confidence: "high"
+    evidence:
+      - source_url: "https://www.destinypedia.com/The_Witness"
+        source_title: "The Witness"
+        source_site: "destinypedia"
+        source_type: "wiki_page"
+search_seeds:
+  ishtar:
+    - "Darkness Witness"
+    - "Unveiling Darkness"
+  destinypedia:
+    - "Darkness"
+    - "The Witness"
+related_entities:
+  - "Witness"
+  - "Traveler"
+  - "Light"
+known_ambiguities:
+  - "Distinguish Darkness as a power/metaphysical concept from entities that use or interpret it."
